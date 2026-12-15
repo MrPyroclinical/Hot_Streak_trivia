@@ -30,6 +30,7 @@ title = "Hot Streak Trivia"
 #making the screen
 pygame.init()
 pygame.font.init()
+pygame.mixer.init()
 screen = pygame.display.set_mode((screen_x,screen_y))
 
 pygame_icon = pygame.image.load(img_path)
