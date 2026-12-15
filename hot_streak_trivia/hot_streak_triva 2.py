@@ -70,7 +70,8 @@ while running:
     for event in pygame.event.get():
         if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
             mouse = pygame.mouse.get_pos()
-            if mouse[0] in range(option_x,option_x + 100) and mouse[1] in range (option_1_y - 10, option_1_y + 10):
+            print(mouse)
+            if mouse[0] in range(option_x -50 ,option_x + 100) and mouse[1] in range (option_1_y - 10, option_1_y + 10):
                 print("started game.")
             elif mouse[0] in range(option_x -50,option_x + 100) and mouse[1] in range (option_2_y - 10, option_2_y + 20):
                 print("clicked on smthing that doesn't exist.")
