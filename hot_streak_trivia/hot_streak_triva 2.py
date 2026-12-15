@@ -7,6 +7,9 @@ import pygame.freetype
 import pygame.color
 
 #defining the variables
+#- defining sounds
+quit_sound = pygame.mixer.Sound("hot_streak_trivia\_sound files\_Ominous_worse_music.mp3")
+# -defining colors
 Color = pygame.color.Color
 red = 255,0,0
 green = 0,255,0
@@ -14,6 +17,7 @@ blue = 0,0,255
 dark_grey = 100,100,100
 light_grey = 150,150,150
 custom_color = 100,50,0
+#screen size
 screen_x = 800
 screen_y = 800
 #title screen fonts
@@ -51,6 +55,6 @@ running = True
 while running:
     for event in pygame.event.get():
         if event.type == pygame.QUIT:
-            play
+            
             running = False
 pygame.quit()                            
