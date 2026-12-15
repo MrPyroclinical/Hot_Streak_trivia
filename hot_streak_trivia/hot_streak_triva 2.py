@@ -23,7 +23,7 @@ font = pygame.font.SysFont(font_style, font_size)
 pygame_icon = pygame.image.load(img_path)
 pygame.display.set_icon(pygame_icon)
 
-pygame.display.set_caption(title,current_version)
+pygame.display.set_caption(title + "\n" + current_version)
 screen.fill(red)
 
 def clear_screen():
