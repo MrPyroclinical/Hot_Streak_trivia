@@ -12,7 +12,7 @@ blue = (0,0,255)
 green = (0,255,0)
 font_style = "D:\hot_streak_trivia\fonts\AARDC___.TTF"
 font_size = 10
-img_path = "D:\hot_streak_trivia\images\buzzer.png"
+img_path = "D:\hot_streak_trivia\_images\buzzer.png"
 current_version = "beta"
 title = "Hot Streak Trivia"
 #making the screen
