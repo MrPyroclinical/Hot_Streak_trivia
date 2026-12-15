@@ -22,10 +22,8 @@ pygame_icon = pygame.image.load(img_path)
 pygame.display.set_icon(pygame_icon)
 pygame.display.set_caption(title + " : " + current_version)
 screen.fill((255,255,255))
-main_font.render_to(screen, (180,100), "Hello World!", (255,0,0))
+main_font.render_to(screen, (180,100), "Hot Streak Trivia", (255,0,0))
 pygame.display.flip()
-
-
 running = True
 while running:
     for event in pygame.event.get():
