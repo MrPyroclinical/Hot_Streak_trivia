@@ -8,10 +8,7 @@ import pygame.freetype
 #defining the variables
 screen_x = 800
 screen_y = 800
-red = 255,0,0
-blue = 0,0,255
-green = 0,255,0
-font_style = "D:\hot_streak_trivia\_fonts\_AARDC___.TTF"
+font_style = "hot_streak_trivia\_fonts\_AARDC___.TTF"
 font_size = 10
 img_path = "hot_streak_trivia\_images\_buzzer.png"
 current_version = "beta"
@@ -24,8 +21,8 @@ main_font = pygame.freetype.Font(font_style, font_size)
 pygame_icon = pygame.image.load(img_path)
 pygame.display.set_icon(pygame_icon)
 pygame.display.set_caption(title + " : " + current_version)
-screen.fill(red)
-font.render(screen, (red), "Hello World!", (red))
+screen.fill((255,255,255))
+main_font.render_to(screen, (400,400), "Hello World!", (255,0,0))
 pygame.display.flip()
 
 
