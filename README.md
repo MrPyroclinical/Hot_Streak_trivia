@@ -1,2 +1,2 @@
-Welcome to Hot Streak trivia \n
-this is one of my very first projects so please be nice \n
+Welcome to Hot Streak trivia,
+this is one of my very first projects so please be nice 
