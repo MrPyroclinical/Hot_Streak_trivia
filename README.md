@@ -1,2 +1,2 @@
-# Hot_Streak_triva
-a game about exponetial trivia and seeing how far you can go
+#Welcome to Hot Streak trivia
+this is one of my very first projects so please be nice
