@@ -5,7 +5,9 @@ import os
 import pygame
 import pygame.freetype
 import pygame.color
-
+pygame.init()
+pygame.font.init()
+pygame.mixer.init()
 #defining the variables
 #- defining sounds
 quit_sound = pygame.mixer.Sound("hot_streak_trivia\_sound files\_Ominous_worse_music.mp3")
@@ -22,21 +24,18 @@ screen_x = 800
 screen_y = 800
 #title screen fonts
 secondary_font = "hot_streak_trivia\_fonts\_AARDC___.TTF"
-secondary_font_size = 25
+secondary_font_size = 30
+secondary_font_pos = 100,100
 font_style = "hot_streak_trivia\_fonts\_FakeHope.ttf"
 font_size = 100
 font_pos = 45,100
-secondary_font_pos = 100,100
+
 #image icon and title
 img_path = "hot_streak_trivia\_images\_buzzer.png"
 current_version = "beta"
 title = "Hot Streak Trivia"
 #making the screen
-pygame.init()
-pygame.font.init()
-pygame.mixer.init()
 screen = pygame.display.set_mode((screen_x,screen_y))
-
 pygame_icon = pygame.image.load(img_path)
 pygame.display.set_icon(pygame_icon)
 pygame.display.set_caption(title + " : " + current_version)
@@ -55,6 +54,7 @@ running = True
 while running:
     for event in pygame.event.get():
         if event.type == pygame.QUIT:
-            
+            quit_sound.play()
+            time.sleep(1.5)
             running = False
 pygame.quit()                            
