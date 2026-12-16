@@ -5,7 +5,7 @@ import os
 import pygame
 import pygame.freetype
 import pygame.color
-import varhold
+import varfolder.varhold
 pygame.init()
 pygame.font.init()
 pygame.mixer.init()
