@@ -6,6 +6,13 @@ import pygame
 import pygame.freetype
 import pygame.color
 import varfolder.varhold as varhold
+
+#defining commands
+def start_game():
+    print(rtd.randint(1,100))
+    return
+
+
 pygame.init()
 pygame.font.init()
 pygame.mixer.init()
@@ -25,7 +32,7 @@ screen.fill((varhold.light_grey))
 quit_sound = pygame.mixer.Sound("hot_streak_trivia\_sound files\_Ominous_worse_music.mp3")
 select_sound = pygame.mixer.Sound("hot_streak_trivia\_sound files\_selectsound.mp3")
 
-pygame.draw.rect(screen, varhold.dark_grey, (varhold.option_x - 10, varhold.option_1_y - 10, 500, 40))
+pygame.draw.rect(screen, varhold.dark_grey, (varhold.option_x - 10, varhold.option_1_y - 10, 500, 50))
 pygame.draw.rect(screen, varhold.dark_grey, (varhold.option_x - 10, varhold.option_2_y - 10, 500, 40))
 pygame.draw.rect(screen, varhold.dark_grey, (varhold.option_x - 10, varhold.option_3_y - 10, 500, 40))
 pygame.draw.rect(screen, varhold.dark_grey, (varhold.option_x - 10, varhold.option_4_y - 10, 500, 50))
@@ -51,10 +58,14 @@ while running:
             mouse = pygame.mouse.get_pos()
             if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:   
                 if mouse[0] in range(varhold.option_x -50 ,varhold.option_x + 150) and mouse[1] in range (varhold.option_1_y - 20, varhold.option_1_y + 30):
+                    select_sound.play()
                     print("started game.")
+                    start_game()
                 elif mouse[0] in range(varhold.option_x -50,varhold.option_x + 150) and mouse[1] in range (varhold.option_2_y - 20, varhold.option_2_y + 30):
+                    select_sound.play()
                     print("clicked on somthing")
                 elif mouse[0] in range(varhold.option_x -50,varhold.option_x + 150) and mouse[1] in range (varhold.option_3_y - 20, varhold.option_3_y + 30):
+                    select_sound.play()
                     print("clicked on extras")
                 elif mouse[0] in range(varhold.option_x -50,varhold.option_x + 150) and mouse[1] in range (varhold.option_4_y - 20, varhold.option_4_y + 30):
                     quit_sound.play()

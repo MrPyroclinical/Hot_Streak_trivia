@@ -37,9 +37,16 @@ screen_y = 800
 
 #title screen option text
 
-op_text_1 = "start game:"
-op_text_2 = "to be added"
-op_text_3 = "extras"
-op_text_4 = "Quit game"
+op_text_1 = "Start game:"
+op_text_2 = "To be added:"
+op_text_3 = "Extras:"
+op_text_4 = "Quit game:"
+
+
+
+
+def start_game():
+    print(rtd.randint(1,100))
+    return
 
 
