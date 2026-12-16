@@ -5,14 +5,14 @@ import os
 import pygame
 import pygame.freetype
 import pygame.color
-from varhold import varhold
+from varhold import white
 pygame.init()
 pygame.font.init()
 pygame.mixer.init()
 #defining the variables
 #- defining sounds
 quit_sound = pygame.mixer.Sound("hot_streak_trivia\_sound files\_Ominous_worse_music.mp3")
-select_sound = pygame.mixer.sound("hot_streak_trivia\_sound files\_selectsound.mp3")
+select_sound = pygame.mixer.Sound("hot_streak_trivia\_sound files\_selectsound.mp3")
 # -defining colors
 Color = pygame.color.Color
 red = 255,0,0
@@ -68,33 +68,24 @@ mm_option_quitgame_text.render_to(screen,(option_x,option_4_y), "Quit", (0,255,2
 #passive requirements
 pygame.display.flip()
 running = True
-while running:
-    if mouse[0] in range(option_x -50 ,option_x + 150) and mouse[1] in range (option_1_y - 20, option_1_y + 30):
-                    select_sound.play()
-    elif mouse[0] in range(option_x -50,option_x + 150) and mouse[1] in range (option_2_y - 20, option_2_y + 30):
-                    select_sound.play()
-    elif mouse[0] in range(option_x -50,option_x + 150) and mouse[1] in range (option_3_y - 20, option_3_y + 30):
-                    select_sound.play()
-    elif mouse[0] in range(option_x -50,option_x + 150) and mouse[1] in range (option_4_y - 20, option_4_y + 30):
-                    select_sound.play()
-    else:    
+while running:    
         for event in pygame.event.get():
+            mouse = pygame.mouse.get_pos()
             if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
-                mouse = pygame.mouse.get_pos()
-                print(mouse)
-            if mouse[0] in range(option_x -50 ,option_x + 150) and mouse[1] in range (option_1_y - 20, option_1_y + 30):
-                print("started game.")
-            elif mouse[0] in range(option_x -50,option_x + 150) and mouse[1] in range (option_2_y - 20, option_2_y + 30):
-                print("clicked on smthing that doesn't exist.")
-            elif mouse[0] in range(option_x -50,option_x + 150) and mouse[1] in range (option_3_y - 20, option_3_y + 30):
-                print("clicked on smthing that doesn't exist.")
-            elif mouse[0] in range(option_x -50,option_x + 150) and mouse[1] in range (option_4_y - 20, option_4_y + 30):
+                print(varhold.white)   
+                if mouse[0] in range(option_x -50 ,option_x + 150) and mouse[1] in range (option_1_y - 20, option_1_y + 30):
+                    print("started game.")
+                elif mouse[0] in range(option_x -50,option_x + 150) and mouse[1] in range (option_2_y - 20, option_2_y + 30):
+                    print("clicked on smthing that doesn't exist.")
+                elif mouse[0] in range(option_x -50,option_x + 150) and mouse[1] in range (option_3_y - 20, option_3_y + 30):
+                    print("clicked on smthing that doesn't exist.")
+                elif mouse[0] in range(option_x -50,option_x + 150) and mouse[1] in range (option_4_y - 20, option_4_y + 30):
+                    quit_sound.play()
+                    time.sleep(1.5)
+                    running = False            
+            if event.type == pygame.QUIT:
                 quit_sound.play()
+                print("quitting game")
                 time.sleep(1.5)
-                running = False            
-    if event.type == pygame.QUIT:
-            quit_sound.play()
-            print("quitting game")
-            time.sleep(1.5)
-            running = False
+                running = False
 pygame.quit()                            
