@@ -1,0 +1,32 @@
+import pygame
+import random as rtd
+#color var
+red = 255,0,0
+green = 0,255,0
+blue = 0,0,255
+dark_grey = 100,100,100
+light_grey = 150,150,150
+custom_color = 100,50,0
+white = 255,255,255
+
+#option cords
+option_x = 150
+option_1_y = 400
+option_2_y = 500
+option_3_y = 600
+option_4_y = 700
+
+#title screen font vars
+font_style = "hot_streak_trivia\_fonts\_FakeHope.ttf"
+font_size = 100
+font_pos = 45,100
+
+#title screen options
+option_font = "hot_streak_trivia\_fonts\_AARDC___.TTF"
+option_font_size = 30
+
+#screen size
+screen_x = 800
+screen_y = 800
+
+
