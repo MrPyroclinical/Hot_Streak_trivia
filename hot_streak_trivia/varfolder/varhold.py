@@ -4,10 +4,12 @@ import random as rtd
 red = 255,0,0
 orange = 255,100,0
 dark_orange = 255, 140, 0
+fire_orange = 255, 119, 0
 yellow = 255,255,0
 green = 0,255,0
 turqouis = 64, 224, 208
 blue = 0,0,255
+black = 0,0,0
 dark_grey = 100,100,100
 light_grey = 150,150,150
 custom_color = 100,50,0

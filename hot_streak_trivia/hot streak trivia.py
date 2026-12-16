@@ -25,17 +25,20 @@ screen.fill((varhold.light_grey))
 quit_sound = pygame.mixer.Sound("hot_streak_trivia\_sound files\_Ominous_worse_music.mp3")
 select_sound = pygame.mixer.Sound("hot_streak_trivia\_sound files\_selectsound.mp3")
 
-
+pygame.draw.rect(screen, varhold.dark_grey, (varhold.option_x - 10, varhold.option_1_y - 10, 500, 40))
+pygame.draw.rect(screen, varhold.dark_grey, (varhold.option_x - 10, varhold.option_2_y - 10, 500, 40))
+pygame.draw.rect(screen, varhold.dark_grey, (varhold.option_x - 10, varhold.option_3_y - 10, 500, 40))
+pygame.draw.rect(screen, varhold.dark_grey, (varhold.option_x - 10, varhold.option_4_y - 10, 500, 50))
 main_font = pygame.freetype.Font(varhold.font_style, varhold.font_size)
 main_font.render_to(screen, (varhold.font_pos), "Hot Streak Trivia", (varhold.custom_color))
 mm_option_playgame_text = pygame.freetype.Font(varhold.option_font, varhold.option_font_size)
-mm_option_playgame_text.render_to(screen,(varhold.option_x,varhold.option_1_y), varhold.op_text_1, (varhold.dark_orange))
+mm_option_playgame_text.render_to(screen,(varhold.option_x,varhold.option_1_y), varhold.op_text_1, (varhold.fire_orange))
 mm_option_settings_text = pygame.freetype.Font(varhold.option_font, varhold.option_font_size)
-mm_option_settings_text.render_to(screen,(varhold.option_x,varhold.option_2_y), varhold.op_text_2, (varhold.dark_orange))
+mm_option_settings_text.render_to(screen,(varhold.option_x,varhold.option_2_y), varhold.op_text_2, (varhold.fire_orange))
 mm_option_extras_text = pygame.freetype.Font(varhold.option_font, varhold.option_font_size)
-mm_option_extras_text.render_to(screen,(varhold.option_x,varhold.option_3_y), varhold.op_text_3, (varhold.dark_orange))
+mm_option_extras_text.render_to(screen,(varhold.option_x,varhold.option_3_y), varhold.op_text_3, (varhold.fire_orange))
 mm_option_quitgame_text = pygame.freetype.Font(varhold.option_font, varhold.option_font_size)
-mm_option_quitgame_text.render_to(screen,(varhold.option_x,varhold.option_4_y), varhold.op_text_4, (varhold.dark_orange))
+mm_option_quitgame_text.render_to(screen,(varhold.option_x,varhold.option_4_y), varhold.op_text_4, (varhold.fire_orange))
 
 
 
