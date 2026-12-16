@@ -76,4 +76,5 @@ while running:
                 print("quitting game")
                 time.sleep(1.5)
                 running = False
-pygame.quit()                            
+                
+pygame.quit()
