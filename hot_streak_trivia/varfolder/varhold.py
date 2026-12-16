@@ -29,4 +29,11 @@ option_font_size = 30
 screen_x = 800
 screen_y = 800
 
+#title screen option text
+
+op_text_1 = "start game:"
+op_text_2 = "to be added"
+op_text_3 = "extras"
+op_text_4 = "Quit game"
+
 

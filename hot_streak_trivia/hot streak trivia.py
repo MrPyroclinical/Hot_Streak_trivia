@@ -29,13 +29,13 @@ select_sound = pygame.mixer.Sound("hot_streak_trivia\_sound files\_selectsound.m
 main_font = pygame.freetype.Font(varhold.font_style, varhold.font_size)
 main_font.render_to(screen, (varhold.font_pos), "Hot Streak Trivia", (varhold.custom_color))
 mm_option_playgame_text = pygame.freetype.Font(varhold.option_font, varhold.option_font_size)
-mm_option_playgame_text.render_to(screen,(varhold.option_x,varhold.option_1_y), "play game:", (0,255,255))
+mm_option_playgame_text.render_to(screen,(varhold.option_x,varhold.option_1_y), varhold.op_text_1, (0,255,255))
 mm_option_settings_text = pygame.freetype.Font(varhold.option_font, varhold.option_font_size)
-mm_option_settings_text.render_to(screen,(varhold.option_x,varhold.option_2_y), "(to be added)", (0,255,255))
+mm_option_settings_text.render_to(screen,(varhold.option_x,varhold.option_2_y), varhold.op_text_2, (0,255,255))
 mm_option_extras_text = pygame.freetype.Font(varhold.option_font, varhold.option_font_size)
-mm_option_extras_text.render_to(screen,(varhold.option_x,varhold.option_3_y), "(to be added)", (0,255,255))
+mm_option_extras_text.render_to(screen,(varhold.option_x,varhold.option_3_y), varhold.op_text_3, (0,255,255))
 mm_option_quitgame_text = pygame.freetype.Font(varhold.option_font, varhold.option_font_size)
-mm_option_quitgame_text.render_to(screen,(varhold.option_x,varhold.option_4_y), "Quit", (0,255,255))
+mm_option_quitgame_text.render_to(screen,(varhold.option_x,varhold.option_4_y), varhold.op_text_4, (0,255,255))
 
 
 
@@ -46,20 +46,19 @@ running = True
 while running:    
         for event in pygame.event.get():
             mouse = pygame.mouse.get_pos()
-            if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
-                print(varhold.red)   
+            if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:   
                 if mouse[0] in range(varhold.option_x -50 ,varhold.option_x + 150) and mouse[1] in range (varhold.option_1_y - 20, varhold.option_1_y + 30):
                     print("started game.")
                 elif mouse[0] in range(varhold.option_x -50,varhold.option_x + 150) and mouse[1] in range (varhold.option_2_y - 20, varhold.option_2_y + 30):
-                    print("clicked on smthing that doesn't exist.")
+                    print("clicked on somthing")
                 elif mouse[0] in range(varhold.option_x -50,varhold.option_x + 150) and mouse[1] in range (varhold.option_3_y - 20, varhold.option_3_y + 30):
-                    print("clicked on smthing that doesn't exist.")
+                    print("clicked on extras")
                 elif mouse[0] in range(varhold.option_x -50,varhold.option_x + 150) and mouse[1] in range (varhold.option_4_y - 20, varhold.option_4_y + 30):
-                    varhold.quit_sound.play()
+                    quit_sound.play()
                     time.sleep(1.5)
                     running = False            
             if event.type == pygame.QUIT:
-                varhold.quit_sound.play()
+                quit_sound.play()
                 print("quitting game")
                 time.sleep(1.5)
                 running = False
