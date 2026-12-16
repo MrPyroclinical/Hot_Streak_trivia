@@ -2,7 +2,10 @@ import pygame
 import random as rtd
 #color var
 red = 255,0,0
+orange = 255,100,0
+yellow = 255,255,0
 green = 0,255,0
+turqouis = 64, 224, 208
 blue = 0,0,255
 dark_grey = 100,100,100
 light_grey = 150,150,150
