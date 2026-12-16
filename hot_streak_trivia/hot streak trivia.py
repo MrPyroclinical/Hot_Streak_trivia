@@ -5,7 +5,7 @@ import os
 import pygame
 import pygame.freetype
 import pygame.color
-import hot_streak_trivia._varholds
+from varhold import varhold
 pygame.init()
 pygame.font.init()
 pygame.mixer.init()
