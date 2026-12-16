@@ -29,13 +29,13 @@ select_sound = pygame.mixer.Sound("hot_streak_trivia\_sound files\_selectsound.m
 main_font = pygame.freetype.Font(varhold.font_style, varhold.font_size)
 main_font.render_to(screen, (varhold.font_pos), "Hot Streak Trivia", (varhold.custom_color))
 mm_option_playgame_text = pygame.freetype.Font(varhold.option_font, varhold.option_font_size)
-mm_option_playgame_text.render_to(screen,(varhold.option_x,varhold.option_1_y), varhold.op_text_1, (0,255,255))
+mm_option_playgame_text.render_to(screen,(varhold.option_x,varhold.option_1_y), varhold.op_text_1, (varhold.dark_orange))
 mm_option_settings_text = pygame.freetype.Font(varhold.option_font, varhold.option_font_size)
-mm_option_settings_text.render_to(screen,(varhold.option_x,varhold.option_2_y), varhold.op_text_2, (0,255,255))
+mm_option_settings_text.render_to(screen,(varhold.option_x,varhold.option_2_y), varhold.op_text_2, (varhold.dark_orange))
 mm_option_extras_text = pygame.freetype.Font(varhold.option_font, varhold.option_font_size)
-mm_option_extras_text.render_to(screen,(varhold.option_x,varhold.option_3_y), varhold.op_text_3, (0,255,255))
+mm_option_extras_text.render_to(screen,(varhold.option_x,varhold.option_3_y), varhold.op_text_3, (varhold.dark_orange))
 mm_option_quitgame_text = pygame.freetype.Font(varhold.option_font, varhold.option_font_size)
-mm_option_quitgame_text.render_to(screen,(varhold.option_x,varhold.option_4_y), varhold.op_text_4, (0,255,255))
+mm_option_quitgame_text.render_to(screen,(varhold.option_x,varhold.option_4_y), varhold.op_text_4, (varhold.dark_orange))
 
 
 

@@ -3,6 +3,7 @@ import random as rtd
 #color var
 red = 255,0,0
 orange = 255,100,0
+dark_orange = 255, 140, 0
 yellow = 255,255,0
 green = 0,255,0
 turqouis = 64, 224, 208
@@ -15,9 +16,9 @@ white = 255,255,255
 #option cords
 option_x = 150
 option_1_y = 400
-option_2_y = 500
-option_3_y = 600
-option_4_y = 700
+option_2_y = 475
+option_3_y = 550
+option_4_y = 625
 
 #title screen font vars
 font_style = "hot_streak_trivia\_fonts\_FakeHope.ttf"
