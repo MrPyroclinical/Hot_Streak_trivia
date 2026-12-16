@@ -71,18 +71,18 @@ while running:
         if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
             mouse = pygame.mouse.get_pos()
             print(mouse)
-            if mouse[0] in range(option_x -50 ,option_x + 100) and mouse[1] in range (option_1_y - 10, option_1_y + 10):
+            if mouse[0] in range(option_x -50 ,option_x + 150) and mouse[1] in range (option_1_y - 20, option_1_y + 30):
                 print("started game.")
-            elif mouse[0] in range(option_x -50,option_x + 100) and mouse[1] in range (option_2_y - 10, option_2_y + 20):
+            elif mouse[0] in range(option_x -50,option_x + 150) and mouse[1] in range (option_2_y - 20, option_2_y + 30):
                 print("clicked on smthing that doesn't exist.")
-            elif mouse[0] in range(option_x -50,option_x + 100) and mouse[1] in range (option_3_y - 10, option_3_y + 20):
+            elif mouse[0] in range(option_x -50,option_x + 150) and mouse[1] in range (option_3_y - 20, option_3_y + 30):
                 print("clicked on smthing that doesn't exist.")
-            elif mouse[0] in range(option_x -50,option_x + 100) and mouse[1] in range (option_4_y - 10, option_4_y + 20):
-                quit_sound.play()
-                time.sleep(1.5)
+            elif mouse[0] in range(option_x -50,option_x + 150) and mouse[1] in range (option_4_y - 20, option_4_y + 30):
+                #quit_sound.play()
                 running = False            
         if event.type == pygame.QUIT:
             quit_sound.play()
+            print("quitting game")
             time.sleep(1.5)
             running = False
 pygame.quit()                            
