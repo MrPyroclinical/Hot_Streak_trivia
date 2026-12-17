@@ -1,5 +1,9 @@
 import pygame
 import random as rtd
+pygame.init()
+pygame.mixer.init()
+pygame.font.init()
+scene = 0
 #color var
 red = 255,0,0
 orange = 255,100,0
@@ -26,6 +30,7 @@ option_4_y = 625
 font_style = "hot_streak_trivia\_fonts\_FakeHope.ttf"
 font_size = 100
 font_pos = 45,100
+title_text = "Hot Streak Trivia"
 
 #title screen options
 option_font = "hot_streak_trivia\_fonts\_AARDC___.TTF"
@@ -42,11 +47,16 @@ op_text_2 = "To be added:"
 op_text_3 = "Extras:"
 op_text_4 = "Quit game:"
 
+#sound vars
+quit_sound = pygame.mixer.Sound("hot_streak_trivia\_sound files\_Ominous_worse_music.mp3")
+select_sound = pygame.mixer.Sound("hot_streak_trivia\_sound files\_selectsound.mp3")
+main_menu_music = pygame.mixer.Sound("hot_streak_trivia\_sound files\_main_menu_music.mp3")
 
-
-
+#commands
 def start_game():
     print(rtd.randint(1,100))
-    file = open("hot_streak_trivia\_varhub.txt", 'w')
+    
+
+
 
 
