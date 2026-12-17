@@ -1,25 +1,25 @@
 import pygame
-import hot_streak_trivia
 import random as rtd
 pygame.init()
 pygame.mixer.init()
 pygame.font.init()
 scene = 0
 #color var
-red = 255,0,0
-orange = 255,100,0
-dark_orange = 255, 140, 0
-fire_orange = 255, 119, 0
-yellow = 255,255,0
-green = 0,255,0
-turqouis = 64, 224, 208
-blue = 0,0,255
-black = 0,0,0
-dark_grey = 100,100,100
-light_grey = 150,150,150
-custom_color = 100,50,0
-white = 255,255,255
-
+colors = {
+    "red":(255,0,0),
+    "orange":(255,100,0),
+    "dark_orange":(255, 140, 0),
+    "fire_orange":(255, 119, 0),
+    "yellow":(255,255,0),
+    "green":(0,255,0),
+    "turqouis":(64, 224, 208),
+    "blue":(0,0,255),
+    "black":(0,0,0),
+    "dark_grey":(100,100,100),
+    "light_grey":(150,150,150),
+    "custom_color":(100,50,0),
+    "white":(255,255,255)
+    }
 #option cords
 option_x = 150
 option_1_y = 400
@@ -54,9 +54,13 @@ select_sound = pygame.mixer.Sound("hot_streak_trivia\_sound files\_selectsound.m
 main_menu_music = pygame.mixer.Sound("hot_streak_trivia\_sound files\_main_menu_music.mp3")
 
 #commands
-def start_game():
-    print(rtd.randint(1,100))
-    screen.fill(black)
+
+    
+
+
+
+    
+
     
 
 
