@@ -53,8 +53,10 @@ quit_sound = pygame.mixer.Sound("hot_streak_trivia\_sound files\_Ominous_worse_m
 select_sound = pygame.mixer.Sound("hot_streak_trivia\_sound files\_selectsound.mp3")
 main_menu_music = pygame.mixer.Sound("hot_streak_trivia\_sound files\_main_menu_music.mp3")
 
-#commands
-
+#hotbar settings
+img_path = "hot_streak_trivia\_images\_buzzer.png"
+current_version = "beta"
+title = "Hot Streak Trivia"
     
 
 
