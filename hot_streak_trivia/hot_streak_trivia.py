@@ -50,15 +50,7 @@ pygame.display.flip()
 running = True
 while running:    
         for event in pygame.event.get():
-            if event==KEY.KEYDOWN:
-                if event.key==KEY.K_RIGHT:
-                    print("right")
-
-
-
-
-            
-                    if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:   
+            if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:   
                         mouse = pygame.mouse.get_pos()
                         if mouse[0] in range(varhold.option_x -50 ,varhold.option_x + 150) and mouse[1] in range (varhold.option_1_y - 20, varhold.option_1_y + 30) and varhold.scene == 0:
                             varhold.select_sound.play()
@@ -76,7 +68,7 @@ while running:
                             print("quitting game")
                             time.sleep(1.5)
                             running = False            
-                    if event.type == pygame.QUIT:
+            if event.type == pygame.QUIT:
                         varhold.main_menu_music.stop()
                         varhold.quit_sound.play()
                         print("quitting game")

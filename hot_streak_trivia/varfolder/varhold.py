@@ -1,4 +1,5 @@
 import pygame
+import hot_streak_trivia
 import random as rtd
 pygame.init()
 pygame.mixer.init()
@@ -55,6 +56,7 @@ main_menu_music = pygame.mixer.Sound("hot_streak_trivia\_sound files\_main_menu_
 #commands
 def start_game():
     print(rtd.randint(1,100))
+    screen.fill(black)
     
 
 
