@@ -30,7 +30,7 @@ Color = pygame.color.Color
 #image icon and title
 varhold.main_menu_music.play()
 #making the screen
-screen = pygame.display.set_mode((varhold.screen_x,varhold.screen_y))
+screen = pygame.display.set_mode((0,0), pygame.RESIZABLE)
 pygame_icon = pygame.image.load(varhold.img_path)
 pygame.display.set_icon(pygame_icon)
 pygame.display.set_caption(varhold.title + " : " + varhold.current_version)

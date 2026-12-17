@@ -38,8 +38,8 @@ option_font = "hot_streak_trivia\_fonts\_AARDC___.TTF"
 option_font_size = 30
 
 #screen size
-screen_x = 800
-screen_y = 800
+#screen_x = 800
+#creen_y = 800
 
 #title screen option text
 
