@@ -47,6 +47,6 @@ op_text_4 = "Quit game:"
 
 def start_game():
     print(rtd.randint(1,100))
-    return
+    file = open("hot_streak_trivia\_varhub.txt", 'w')
 
 
