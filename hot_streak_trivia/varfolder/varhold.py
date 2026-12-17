@@ -4,6 +4,9 @@ pygame.init()
 pygame.mixer.init()
 pygame.font.init()
 scene = 0
+#screen size
+info = pygame.display.Info()
+screen_x, screen_y = info.current_w, info.current_h
 #color var
 colors = {
     "red":(255,0,0),
@@ -21,25 +24,26 @@ colors = {
     "white":(255,255,255)
     }
 #option cords
-option_x = 150
+option_x = (screen_x//2)
 option_1_y = 400
 option_2_y = 475
 option_3_y = 550
 option_4_y = 625
 
+
 #title screen font vars
 font_style = "hot_streak_trivia\_fonts\_FakeHope.ttf"
 font_size = 100
-font_pos = 45,100
+font_pos = 150,100
 title_text = "Hot Streak Trivia"
+
 
 #title screen options
 option_font = "hot_streak_trivia\_fonts\_AARDC___.TTF"
 option_font_size = 30
 
-#screen size
-#screen_x = 800
-#creen_y = 800
+logo = pygame.image.load('hot_streak_trivia\_images\_logo.png')
+scaled_image = pygame.transform.scale(logo, (500, 500))
 
 #title screen option text
 

@@ -1,0 +1,1 @@
+scaled_image = pygame.transform.scale(logo, (200, 200))
