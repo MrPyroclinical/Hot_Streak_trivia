@@ -75,7 +75,10 @@ title = "Hot Streak Trivia"
 
 #new text
 changed_text_1 = "Loading..."
-font_pos_new = 750,500
+font_pos_1 = 750,500
+
+changed_text_2 = "welcome to hot streak trivia"
+font_pos_2 = 100,100
 #he sacrifices the rook!!!!!!
 rook = pygame.image.load(resource_path(r"hot_streak_trivia\_images\_LightRook.png"))
 rook_start_x, rook_start_y = 0,0

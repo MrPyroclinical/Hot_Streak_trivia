@@ -16,7 +16,7 @@ def start_game():
   varhold.main_menu_music.stop()
   screen.fill(varhold.colors["light_grey"])
   varhold.title_text = varhold.changed_text_1
-  varhold.font_pos = varhold.font_pos_new
+  varhold.font_pos = varhold.font_pos_1
   main_font.render_to(
       screen,
       varhold.font_pos,
@@ -30,6 +30,14 @@ def start_game():
 
 def introduction():
   screen.fill(varhold.colors["white"])
+  varhold.title_text = varhold.changed_text_2
+  varhold.font_pos = varhold.font_pos_2
+  main_font.render_to(
+      screen,
+      varhold.font_pos,
+      varhold.title_text,
+      varhold.colors["custom_color"])
+  pygame.display.update()
   return
 
 
