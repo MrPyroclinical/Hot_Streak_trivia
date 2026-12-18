@@ -1,1 +1,0 @@
-scaled_image = pygame.transform.scale(varhold.logo, (200, 200))
