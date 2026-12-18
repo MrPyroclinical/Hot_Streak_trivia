@@ -1,4 +1,6 @@
 import pygame
+import sys
+import os
 import random as rtd
 pygame.init()
 pygame.mixer.init()
@@ -42,7 +44,12 @@ title_text = "Hot Streak Trivia"
 option_font = "hot_streak_trivia\_fonts\_AARDC___.TTF"
 option_font_size = 30
 
-logo = pygame.image.load('hot_streak_trivia\_images\_logo.png')
+#logo = pygame.image.load('hot_streak_trivia\_images\_logo.png')
+
+def resource_path(relative_path):
+  base_path = getattr(sys, "_MEIPASS", os.path.abspath("."))
+  return os.path.join(base_path, relative_path)
+logo = pygame.image.load(resource_path(r"hot_streak_trivia\_images\_logo.png"))
 scaled_image = pygame.transform.scale(logo, (500, 500))
 
 #title screen option text

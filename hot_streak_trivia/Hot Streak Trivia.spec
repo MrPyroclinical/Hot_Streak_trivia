@@ -5,7 +5,7 @@ a = Analysis(
     ['hot_streak_trivia.py'],
     pathex=[],
     binaries=[],
-    datas=[('hot_streak_trivia/_sound files', 'hot_streak_trivia/_sound files'), ('hot_streak_trivia/_images', 'hot_streak_trivia/_images'), ('hot_streak_trivia/_fonts', 'hot_streak_trivia/_fonts')],
+    datas=[('_sound files', 'hot_streak_trivia/_sound files'), ('_images', 'hot_streak_trivia/_images'), ('_fonts', 'hot_streak_trivia/_fonts')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
