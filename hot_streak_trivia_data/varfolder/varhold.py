@@ -34,7 +34,7 @@ colors = {
     "light_grey": (150, 150, 150),
     "custom_color": (100, 50, 0),
     "white": (255, 255, 255),
-    "jepordy blue":(6, 12, 233)
+    "jeopardy blue":(6, 12, 233)
 }
 
 # option cords
@@ -76,9 +76,14 @@ title = "Hot Streak Trivia"
 #new text
 changed_text_1 = "Loading..."
 font_pos_1 = 750,500
-
+#___________________________________________
 changed_text_2 = "welcome to hot streak trivia"
 font_pos_2 = 100,100
 #he sacrifices the rook!!!!!!
 rook = pygame.image.load(resource_path(r"hot_streak_trivia\_images\_LightRook.png"))
 rook_start_x, rook_start_y = 0,0
+#_________________________________________
+introduction_font = resource_path(r"_fonts\Geoparody Rg.otf")
+introduction_font_pos = 150, 500
+introduction_words ="In this game you will score points though multipliers, not through the main questions"
+introduction_font_size = 24

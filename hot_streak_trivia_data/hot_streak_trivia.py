@@ -37,7 +37,15 @@ def introduction():
       varhold.font_pos,
       varhold.title_text,
       varhold.colors["custom_color"])
+  introduction_text = pygame.freetype.Font(varhold.introduction_font, varhold.introduction_font_size)
+  introduction_text.render_to(
+    screen,
+    varhold.introduction_font_pos,
+    varhold.introduction_words,
+    varhold.colors["jeopardy blue"]
+  )
   pygame.display.update()
+
   return
 
 
