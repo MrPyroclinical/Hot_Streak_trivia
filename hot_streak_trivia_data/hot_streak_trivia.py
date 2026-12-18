@@ -13,8 +13,10 @@ running = True
 
 # commands
 def start_game():
+  varhold.main_menu_music.stop()
   screen.fill(varhold.colors["light_grey"])
-  varhold.title_text = "no more"
+  varhold.title_text = varhold.changed_text_1
+  varhold.font_pos = varhold.font_pos_new
   main_font.render_to(
       screen,
       varhold.font_pos,
@@ -22,15 +24,16 @@ def start_game():
       varhold.colors["custom_color"],
   )
   varhold.scene = varhold.scene + 1
-  pygame.display.flip()
+  pygame.display.update()
+  time.sleep(3)
+  introduction()
 
-
-def show_extras():
-  screen.fill(varhold.black)
-  time.sleep(2)
-  varhold.rook.render_to(
-    screen, varhold.rook_start_x, varhold.rook_start_y)
+def introduction():
+  screen.fill(varhold.colors["white"])
   return
+
+
+
 
 
 def quit_game():
@@ -160,7 +163,6 @@ while running:
             varhold.option_3_y - 20, varhold.option_3_y + 30
         ):
           varhold.select_sound.play()
-          show_extras()
         elif mouse[0] in range(
             varhold.option_x - 50, varhold.option_x + 150
         ) and mouse[1] in range(

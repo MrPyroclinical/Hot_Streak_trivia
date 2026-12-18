@@ -33,7 +33,8 @@ colors = {
     "dark_grey": (100, 100, 100),
     "light_grey": (150, 150, 150),
     "custom_color": (100, 50, 0),
-    "white": (255, 255, 255)
+    "white": (255, 255, 255),
+    "jepordy blue":(6, 12, 233)
 }
 
 # option cords
@@ -72,6 +73,9 @@ img_path = resource_path(r"hot_streak_trivia\_images\_buzzer.png")
 current_version = "beta"
 title = "Hot Streak Trivia"
 
-
+#new text
+changed_text_1 = "Loading..."
+font_pos_new = 750,500
 #he sacrifices the rook!!!!!!
 rook = pygame.image.load(resource_path(r"hot_streak_trivia\_images\_LightRook.png"))
+rook_start_x, rook_start_y = 0,0
