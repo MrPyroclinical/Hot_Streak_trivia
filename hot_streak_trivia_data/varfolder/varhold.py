@@ -71,3 +71,7 @@ main_menu_music = pygame.mixer.Sound(resource_path(r"hot_streak_trivia\_sound fi
 img_path = resource_path(r"hot_streak_trivia\_images\_buzzer.png")
 current_version = "beta"
 title = "Hot Streak Trivia"
+
+
+#he sacrifices the rook!!!!!!
+rook = pygame.image.load(resource_path(r"hot_streak_trivia\_images\_LightRook.png"))

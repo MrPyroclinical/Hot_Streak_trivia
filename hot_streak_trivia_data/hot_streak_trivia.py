@@ -26,6 +26,10 @@ def start_game():
 
 
 def show_extras():
+  screen.fill(varhold.black)
+  time.sleep(2)
+  varhold.rook.render_to(
+    screen, varhold.rook_start_x, varhold.rook_start_y)
   return
 
 
